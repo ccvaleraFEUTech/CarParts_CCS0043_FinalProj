@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <circle cx="50" cy="50" r="46" fill="#eef1f5"/>
+  <path d="M30 25 H55 L75 45 L50 70 L30 50 Z" fill="#14213d" stroke="#0d1526" stroke-width="2"/>
+  <circle cx="40" cy="35" r="5" fill="#ffffff"/>
+  <text x="42" y="66" font-size="22" fill="#d90429" font-family="Arial" font-weight="bold">₱</text>
+</svg>

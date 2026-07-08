@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <circle cx="100" cy="100" r="95" fill="#eef1f5"/>
+  <g transform="translate(100,100) rotate(20)">
+    <rect x="-8" y="-70" width="16" height="140" rx="6" fill="#14213d"/>
+    <g stroke="#8a919c" stroke-width="5" fill="none">
+      <path d="M-18 -55 Q0 -50 18 -55"/>
+      <path d="M-18 -35 Q0 -30 18 -35"/>
+      <path d="M-18 -15 Q0 -10 18 -15"/>
+      <path d="M-18 5 Q0 10 18 5"/>
+      <path d="M-18 25 Q0 30 18 25"/>
+    </g>
+    <rect x="-14" y="-78" width="28" height="14" rx="3" fill="#3d4756"/>
+    <rect x="-14" y="62" width="28" height="14" rx="3" fill="#3d4756"/>
+  </g>
+</svg>

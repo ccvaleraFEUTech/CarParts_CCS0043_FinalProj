@@ -1,0 +1,421 @@
+/* =========================================
+   style.css - Car Parts Web App
+   CCS0043 - Application Development and Emerging Technologies
+   Visual style modeled after the PK Auto Parts reference site.
+   ========================================= */
+
+/* --- Color Palette ---
+   Black       : #000000
+   Dark Red    : #8B0000
+   Accent Red  : #9c0d0d
+   White       : #ffffff
+   Light Gray  : #f4f4f4
+*/
+
+body {
+    font-family: 'Nunito', Arial, sans-serif;
+    color: #212529;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-weight: bolder;
+}
+
+/* ---------- Floating Navbar (matches PK Auto Parts' custom-nav) ---------- */
+.custom-nav {
+    background-color: rgba(0, 0, 0, 0.6);
+    margin: 20px;
+    border-radius: 15px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 10;
+}
+
+.custom-nav .logo-img {
+    width: 38px;
+    height: 38px;
+}
+
+.custom-nav .navbar-brand span {
+    color: #ffffff;
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+.custom-nav .navbar-nav .nav-link {
+    color: #ffffff;
+    font-weight: bolder;
+    margin: 0 8px;
+    transition: color 0.3s;
+}
+
+.custom-nav .navbar-nav .nav-item.active .nav-link,
+.custom-nav .navbar-nav .nav-link:hover {
+    color: #e52b34;
+}
+
+.navbar-toggler {
+    color: #ffffff;
+    border: none;
+}
+
+/* On pages without a hero image, the nav needs a solid background so it's readable */
+.custom-nav.solid-nav {
+    position: relative;
+    background-color: #000000;
+    margin: 0;
+    border-radius: 0;
+}
+
+/* ---------- Hero Section ---------- */
+.home-bg {
+    background: url('../images/hero-bg.svg') center/cover no-repeat;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.bg-overlay {
+    background: rgba(0, 0, 0, 0.55);
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+}
+
+.header_title {
+    font-size: 56px;
+    font-weight: 400;
+    line-height: 1.2;
+    text-transform: capitalize;
+    color: #ffffff;
+}
+
+.scroll_down {
+    position: absolute;
+    bottom: 5vh;
+    width: 100%;
+    text-align: center;
+    z-index: 2;
+}
+
+.scroll_down a {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    color: #ffffff;
+}
+
+.scroll_down a:hover {
+    color: #e52b34;
+}
+
+/* ---------- Buttons ---------- */
+.btn-outline-custom {
+    background-color: transparent;
+    border: 2px solid #fff;
+    color: #fff;
+    letter-spacing: 1px;
+    transition: all 0.4s;
+    border-radius: 30px;
+    padding: 12px 26px;
+}
+
+.btn-outline-custom:hover {
+    background-color: #f3c6c6;
+    border-color: #fff;
+    color: #000;
+}
+
+.custom-btn {
+    background-color: #000;
+    color: #fff;
+    border: 2px solid #000;
+    padding: 10px 24px;
+    text-transform: uppercase;
+    border-radius: 4px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.custom-btn:hover {
+    background-color: #fff;
+    color: #000;
+}
+
+/* ---------- Section Headings ---------- */
+.section-title,
+.Header_Topic {
+    text-align: center;
+    color: #8B0000;
+    font-weight: bolder;
+}
+
+/* ---------- Why Choose Us ---------- */
+.choseus_area {
+    padding: 60px 0;
+    background-color: #f4f4f4;
+}
+
+.chose_icone img {
+    width: 70px;
+    height: 70px;
+    margin-bottom: 14px;
+}
+
+.single_chose {
+    text-align: center;
+    padding: 0 15px;
+}
+
+/* ---------- Product / Category Cards ---------- */
+.card-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.product-card,
+.category-card {
+    background-color: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    border: none;
+}
+
+.product-card:hover,
+.category-card:hover {
+    transform: translateY(-8px);
+}
+
+.card-img-top,
+.product-card img {
+    height: 200px;
+    object-fit: contain;
+    background-color: #ffffff;
+    padding: 15px;
+}
+
+.price-text {
+    font-weight: 700;
+    color: #8B0000;
+    font-size: 1.1rem;
+}
+
+/* ---------- Custom "Order Now" Band ---------- */
+.custom-section {
+    background-color: #8B0000;
+    padding: 40px 0;
+}
+
+.custom-section h2 {
+    color: #ffffff;
+}
+
+/* ---------- Footer (matches PK Auto Parts) ---------- */
+footer {
+    background-color: #000000;
+    color: #fff;
+    padding: 40px 0;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.footer-section {
+    flex: 1 1 280px;
+    margin: 20px;
+}
+
+.footer-section h3 {
+    border-bottom: 2px solid #9c0d0d;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.footer-section p,
+.footer-section ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    line-height: 1.8;
+}
+
+.footer-section a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.footer-section a:hover {
+    color: #9c0d0d;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    margin: 0 20px;
+    border-top: 1px solid #444;
+}
+
+.disclaimer-text {
+    font-size: 0.8rem;
+    color: #adb5bd;
+}
+
+/* ---------- Page Banner (used on interior pages instead of the full hero) ---------- */
+.page-banner {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 50px 0;
+    text-align: center;
+}
+
+/* ---------- Filter Sidebar (Products page) ---------- */
+.filter-box {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 1.25rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.filter-list li {
+    margin-bottom: 10px;
+}
+
+.filter-list a {
+    color: #212529;
+    text-decoration: none;
+}
+
+.filter-list a:hover,
+.filter-list a.active {
+    color: #8B0000;
+    font-weight: 700;
+}
+
+/* ---------- Product Search Bar ---------- */
+.search-bar-box {
+    max-width: 600px;
+    margin: 0 auto;
+    gap: 10px;
+}
+
+.search-input {
+    border: 2px solid #8B0000;
+    border-radius: 30px;
+    padding: 10px 20px;
+}
+
+.search-btn {
+    background-color: #8B0000;
+    border-color: #8B0000;
+    border-radius: 30px;
+    padding: 10px 25px;
+    color: #fff;
+}
+
+.search-btn:hover {
+    background-color: #000000;
+    border-color: #000000;
+}
+
+/* ---------- Product Details Page ---------- */
+.detail-image-box {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 2rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.detail-price {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #8B0000;
+}
+
+.detail-desc {
+    color: #495057;
+    margin-bottom: 1.5rem;
+}
+
+.product-colors .swatch {
+    display: inline-block;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    margin-right: 10px;
+    cursor: pointer;
+    border: 3px solid transparent;
+}
+
+.swatch-black { background-color: #000000; }
+.swatch-red   { background-color: #8B0000; }
+.swatch-gray  { background-color: #6c757d; }
+
+.product-colors .swatch.active {
+    border-color: #212529;
+}
+
+/* ---------- Cart Page ---------- */
+.cart-item-img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+    background-color: #f4f4f4;
+    border-radius: 8px;
+    padding: 8px;
+}
+
+.summary-box,
+.checkout-box {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* ---------- Auth Pages (Login / Register) ---------- */
+.auth-section {
+    min-height: 70vh;
+    background-color: #f4f4f4;
+    padding: 40px 15px;
+}
+
+.auth-box {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    max-width: 480px;
+    width: 100%;
+}
+
+.auth-tabs {
+    border-bottom: 2px solid #e9ecef;
+}
+
+.auth-tab {
+    flex: 1;
+    text-align: center;
+    padding: 10px 0;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    color: #6c757d;
+    text-decoration: none;
+    border-bottom: 3px solid transparent;
+    margin-bottom: -2px;
+}
+
+.auth-tab.active {
+    color: #8B0000;
+    border-bottom-color: #8B0000;
+}

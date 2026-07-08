@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <circle cx="100" cy="100" r="95" fill="#eef1f5"/>
+  <circle cx="100" cy="100" r="55" fill="#c9ced6" stroke="#3d4756" stroke-width="3"/>
+  <g stroke="#8a919c" stroke-width="3">
+    <line x1="100" y1="55" x2="100" y2="70"/>
+    <line x1="100" y1="130" x2="100" y2="145"/>
+    <line x1="55" y1="100" x2="70" y2="100"/>
+    <line x1="130" y1="100" x2="145" y2="100"/>
+    <line x1="68" y1="68" x2="78" y2="78"/>
+    <line x1="122" y1="122" x2="132" y2="132"/>
+    <line x1="68" y1="132" x2="78" y2="122"/>
+    <line x1="122" y1="78" x2="132" y2="68"/>
+  </g>
+  <circle cx="100" cy="100" r="10" fill="#3d4756"/>
+  <!-- caliper -->
+  <path d="M120 65 Q150 75 150 105 Q150 130 128 138 L120 120 Q135 112 135 100 Q135 85 118 80 Z"
+        fill="#d90429" stroke="#8a0018" stroke-width="1.5"/>
+</svg>

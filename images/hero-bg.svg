@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1526"/>
+      <stop offset="100%" stop-color="#1c2b4a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="80%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#3a5a8c" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#3a5a8c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="carBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3d4756"/>
+      <stop offset="100%" stop-color="#161b24"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="500" fill="url(#bgGrad)"/>
+  <rect width="1200" height="500" fill="url(#glow)"/>
+
+  <!-- faint floor grid lines -->
+  <g stroke="#2a3b5c" stroke-width="1" opacity="0.4">
+    <line x1="0" y1="430" x2="1200" y2="430"/>
+    <line x1="0" y1="460" x2="1200" y2="460"/>
+    <line x1="0" y1="490" x2="1200" y2="490"/>
+  </g>
+
+  <!-- stylized car (side-front view) -->
+  <g transform="translate(620,150)">
+    <ellipse cx="290" cy="290" rx="330" ry="30" fill="#000000" opacity="0.35"/>
+
+    <!-- body -->
+    <path d="M40 220
+             Q60 140 150 120
+             L360 120
+             Q460 130 520 210
+             L560 220
+             Q580 225 580 245
+             L580 265
+             Q580 275 570 275
+             L520 275
+             Q515 235 465 235
+             Q415 235 410 275
+             L200 275
+             Q195 235 145 235
+             Q95 235 90 275
+             L40 275
+             Q30 275 30 265
+             L30 235
+             Q30 222 40 220 Z"
+          fill="url(#carBody)"/>
+
+    <!-- windshield / windows -->
+    <path d="M175 130 Q200 95 260 92 L340 92 Q385 95 405 130 L385 150 L200 150 Z"
+          fill="#0d1526" opacity="0.9"/>
+
+    <!-- headlight -->
+    <ellipse cx="555" cy="205" rx="22" ry="14" fill="#ffe9b3"/>
+    <ellipse cx="555" cy="205" rx="22" ry="14" fill="none" stroke="#fff3d6" stroke-width="2"/>
+
+    <!-- red accent stripe -->
+    <rect x="90" y="230" width="420" height="6" rx="3" fill="#d90429"/>
+
+    <!-- wheels -->
+    <circle cx="145" cy="275" r="45" fill="#0a0d13"/>
+    <circle cx="145" cy="275" r="26" fill="#3d4756"/>
+    <circle cx="145" cy="275" r="8" fill="#0a0d13"/>
+
+    <circle cx="465" cy="275" r="45" fill="#0a0d13"/>
+    <circle cx="465" cy="275" r="26" fill="#3d4756"/>
+    <circle cx="465" cy="275" r="8" fill="#0a0d13"/>
+  </g>
+</svg>
